@@ -5,7 +5,7 @@
 
 ## Requirements
 The following requirements must be fulfilled for this module to work.
-* PHP version 5.3-0 or greater.
+* PHP version 5.3.0 or greater.
 * PHP SoapClient ([http://php.net/manual/en/class.soapclient.php](http://php.net/manual/en/class.soapclient.php))
 * Openssl
 * cURL lib must be enabled for PHP ([http://php.net/manual/en/book.curl.php](http://php.net/manual/en/book.curl.php))
